@@ -1,0 +1,13 @@
+Username,Email,AccountStatus,LastLoginDate,AssignedGroups,MFAEnabled
+arivera,arivera@example.com,Active,2026-11-10,SEC-Marketing-Analysts,True
+jdoe,jdoe@example.com,Active,2026-12-20,SEC-Finance-Users;SEC-Marketing-Analysts,True
+tchen,tchen@example.com,Active,2026-12-22,SEC-IT-Admins,True
+mbrooks,mbrooks@example.com,Active,2026-08-15,SEC-Marketing-Analysts,True
+ckim,ckim@example.com,Disabled,2026-09-01,SEC-HR-Users,True
+dpatel,dpatel@example.com,Active,2026-12-21,SEC-Finance-Users,False
+jfoster,jfoster@example.com,Active,2026-12-19,SEC-IT-Admins,True
+rmorgan,rmorgan@example.com,Active,2026-09-05,SEC-Sales-Users,True
+shassan,shassan@example.com,Active,2026-12-18,SEC-Engineering-Users;SEC-IT-Admins,False
+mlee,mlee@example.com,Active,2026-12-22,SEC-Marketing-Analysts,True
+egomez,egomez@example.com,Active,2026-07-20,SEC-Sales-Users,True
+cwright,cwright@example.com,Active,2026-12-21,SEC-Finance-Users,True

@@ -1,0 +1,13 @@
+EmployeeID,FullName,Email,Department,Status,ManagerEmail
+E1001,Alex Rivera,arivera@example.com,Marketing,Terminated,mlee@example.com
+E1002,Jordan Doe,jdoe@example.com,Finance,Active,kpatel@example.com
+E1003,Taylor Chen,tchen@example.com,IT,Active,sbrooks@example.com
+E1004,Morgan Brooks,mbrooks@example.com,Marketing,Active,mlee@example.com
+E1005,Casey Kim,ckim@example.com,HR,Terminated,rgarcia@example.com
+E1006,Devon Patel,dpatel@example.com,Finance,Active,kpatel@example.com
+E1007,Jamie Foster,jfoster@example.com,IT,Active,sbrooks@example.com
+E1008,Riley Morgan,rmorgan@example.com,Sales,OnLeave,dwhite@example.com
+E1009,Samira Hassan,shassan@example.com,Engineering,Active,sbrooks@example.com
+E1010,Marcus Lee,mlee@example.com,Marketing,Active,dwhite@example.com
+E1011,Elena Gomez,egomez@example.com,Sales,Terminated,dwhite@example.com
+E1012,Chris Wright,cwright@example.com,Finance,Active,kpatel@example.com
